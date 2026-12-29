@@ -56,14 +56,14 @@ jobs:
       - name: Build CTAN cards (LaTeX)
         run: bash _site/gen.sh --strict --only ctan
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         if: always()
         with:
           name: build-logs-latex
           path: _temp/build-_site-logs/
           if-no-files-found: ignore
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         with:
           name: latex-outputs
           path: |
@@ -136,7 +136,7 @@ jobs:
           echo '#import "@preview/cmarker:0.1.9"' | typst compile --root . - /dev/null --format pdf
 
       - name: Download LaTeX outputs
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
         with:
           name: latex-outputs
           path: .
@@ -156,18 +156,18 @@ jobs:
         env:
           GEN_EXCLUDE: ${{ vars.GEN_EXCLUDE }}
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         if: always()
         with:
           name: build-logs
           path: _temp/build-_site-logs/
           if-no-files-found: ignore
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d  # v6.0.0
 
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
 
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346  # v5.0.1
