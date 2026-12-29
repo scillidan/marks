@@ -140,7 +140,8 @@ if [[ -n "${GEN_EXCLUDE:-}" ]]; then
 fi
 
 # Serialize EXCLUDE_PATHS for the Python manifest assembly step.
-export _SITE_EXCLUDE_PATHS_JSON="$($PYTHON -c 'import json,sys; print(json.dumps(sys.argv[1:]))' "${EXCLUDE_PATHS[@]}")"
+_SITE_EXCLUDE_PATHS_JSON="$($PYTHON -c 'import json,sys; print(json.dumps(sys.argv[1:]))' "${EXCLUDE_PATHS[@]}")"
+export _SITE_EXCLUDE_PATHS_JSON
 
 # Dependencies that force a full rebuild of all rules when they change.
 GLOBAL_DEPS=(
