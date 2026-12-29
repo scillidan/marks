@@ -29,7 +29,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
-from _common import convert_to_jpg, find_imagemagick_cli, safe_staging_dir
+from _common import convert_to_jpg, safe_staging_dir
 from gen_a4_latex import process_markdown
 
 _MARKDOWN_OPTS = (
@@ -210,7 +210,7 @@ def main():
     # 1. Run each side through the standard per-post markdown pipeline.
     #    Images from both sides land in the same images/ dir; each side's body
     #    is kept under a distinct name so they can be aligned later.
-    body_en, meta_en, images_dir = process_markdown(md_en, latex_dir)
+    body_en, meta_en, _ = process_markdown(md_en, latex_dir)
     body_en.replace(latex_dir / "body-en.md")
     meta_en.replace(latex_dir / "meta-en.tex")
     body_zh, meta_zh, _ = process_markdown(md_zh, latex_dir)

@@ -16,7 +16,6 @@ Usage:
 """
 
 import argparse
-import io
 import os
 import re
 import sys
@@ -35,7 +34,7 @@ _FM_RE = re.compile(r"^---\s*\n(.*?)\n---", re.DOTALL)
 def read_weight(path: Path) -> int:
     """Return the frontmatter `weight` of a markdown file (0 if absent)."""
     try:
-        text = io.open(path, encoding="utf-8").read()
+        text = path.read_text(encoding="utf-8")
     except OSError:
         return 0
     m = _FM_RE.search(text)
@@ -79,13 +78,13 @@ def sync_subdir(source_root: Path, subdir: str, dest_root: Path) -> int:
     # order subdirectories (e.g. in the site manifest).
     if index_src.is_file():
         (dest_dir / "_index.md").write_text(
-            io.open(index_src, encoding="utf-8").read(), encoding="utf-8"
+            index_src.read_text(encoding="utf-8"), encoding="utf-8"
         )
         copied += 1
 
     for i, (_, name) in enumerate(entries, 1):
         dest = dest_dir / f"{i:03d}_{name}"
-        text = io.open(src_dir / name, encoding="utf-8").read()
+        text = (src_dir / name).read_text(encoding="utf-8")
         dest.write_text(strip_frontmatter(text), encoding="utf-8")
         copied += 1
     print(f"[{subdir}] copied {copied} markdown files to {dest_dir}")

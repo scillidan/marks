@@ -120,6 +120,7 @@ def run_commands(commands, input_path):
     r = subprocess.run(
         shell_cmd,
         shell=True,
+        check=False,
         cwd=str(PROJECT_ROOT),
         capture_output=True,
         text=True,
