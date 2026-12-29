@@ -1,0 +1,65 @@
+amends "hk:/Config.pkl"
+import "hk:/Builtins.pkl"
+
+local assets = List(
+  "**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.webp", "**/*.avif",
+  "**/*.gif", "**/*.ico", "**/*.svg", "**/*.bmp",
+  "**/*.pdf", "**/*.mp3", "**/*.ogg", "**/*.wav", "**/*.mp4", "**/*.webm",
+)
+
+fail_fast = false
+// _output/ holds generated PDFs (some tracked); _temp/ holds build scratch.
+exclude = List("**/.git/**", "**/.ruff_cache/**", "**/_temp/**", "**/_output/**")
+
+local checks = new Mapping<String, Step | Group> {
+  ["merge-conflict"] = Builtins.check_merge_conflict
+
+  ["large-files"] = new Step {
+    // 50 MiB ceiling for non-media files (largest tracked non-asset is ~54 KiB).
+    // glob ensures the step skips instead of running with empty {{files}}.
+    glob = List("**/*")
+    exclude = assets
+    check = "hk util check-added-large-files --maxkb 51200 {{files}}"
+  }
+
+  ["ruff"] = Builtins.ruff
+  ["ruff-format"] = (Builtins.ruff_format) { depends = List("ruff") }
+
+  ["shfmt"] = Builtins.shfmt
+  ["shellcheck"] = (Builtins.shellcheck) { check = "shellcheck -x {{files}}" }
+
+  ["stylua"] = Builtins.stylua
+  ["typstyle"] = Builtins.typstyle
+  ["prettier"] = (Builtins.prettier) { glob = List("**/*.html", "**/*.css", "**/*.json") }
+
+  ["actionlint"] = Builtins.actionlint
+
+  ["hygiene"] = new Group {
+    steps {
+      ["trailing-whitespace"] = (Builtins.trailing_whitespace) {
+        // Two trailing spaces are intentional Markdown hard line breaks here.
+        exclude = assets + List("post/**/*.md", "post_zh-cn/**/*.md")
+      }
+      ["eof-newline"] = (Builtins.newlines) {
+        exclude = assets
+      }
+    }
+  }
+}
+
+hooks {
+  ["pre-commit"] {
+    fix = false
+    stage = false
+    steps = checks
+  }
+  ["check"] {
+    fix = false
+    steps = checks
+  }
+  ["fix"] {
+    fix = true
+    stage = false
+    steps = checks
+  }
+}
