@@ -14,7 +14,7 @@
     John Harrison Doh \
     john.doh\@email.com \
     2697 Blane Street, Saint Luis, Missouri
-  ]
+  ],
 )
 
 // scenes are divided by headings:
@@ -60,7 +60,7 @@ Suddenly a PTERODACTYL flies through the coffee-shop window.
 
   Ahh! What's that!
 ][
-  ==  JANE
+  == JANE
 
   What the hell?
 ]

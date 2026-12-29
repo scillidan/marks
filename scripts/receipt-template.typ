@@ -4,24 +4,32 @@
 #import "@preview/itemize:0.2.0" as el
 
 #let short-long-term(mode, short-form, long-form) = {
-    // Force short mode by default, ignoring the first-use "both" behavior
-    let m = if mode == none or mode == "" or mode == "both" { "short" } else { mode }
-    if m == "short" { short-form }
-    else if m == "long" { long-form }
-    else {
-      short-form + " (" + long-form + ")"
-    }
+  // Force short mode by default, ignoring the first-use "both" behavior
+  let m = if mode == none or mode == "" or mode == "both" {
+    "short"
+  } else {
+    mode
   }
+  if m == "short" {
+    short-form
+  } else if m == "long" {
+    long-form
+  } else {
+    short-form + " (" + long-form + ")"
+  }
+}
 
 #let resume-enum(doc) = el.default-enum-list(auto-resuming: auto)[
   #el.auto-resume-enum(auto-resuming: true, doc)
 ]
 
-#let divider() = {{
-  v(.1em)
-  line(stroke: 1pt, length: 100%)
-  v(.1em)
-}}
+#let divider() = {
+  {
+    v(.1em)
+    line(stroke: 1pt, length: 100%)
+    v(.1em)
+  }
+}
 
 #let indent(content) = {
   h(2em)
@@ -40,14 +48,26 @@
       ]
     ]
   }
-  show: init-glossary.with(yaml("receipt-measure.yaml"), term-links: true, format-term: short-long-term)
+  show: init-glossary.with(
+    yaml("receipt-measure.yaml"),
+    term-links: true,
+    format-term: short-long-term,
+  )
   doc
 }
 
-#let receipt-layout(doc, size: 8pt, font: ("Sarasa Mono SC",), rotate: false, width: none) = {
+#let receipt-layout(
+  doc,
+  size: 8pt,
+  font: ("Sarasa Mono SC",),
+  rotate: false,
+  width: none,
+) = {
   let page-width = if rotate {
     if width == none { 105mm } else { width }
-  } else { 74mm }
+  } else {
+    74mm
+  }
   set page(
     width: page-width,
     height: if rotate { 74mm } else { auto },
@@ -60,7 +80,12 @@
 // Aggregate layout: landscape A4 flowing into N columns. The default column
 // count of 4 matches the single-mode A7 width (74mm), so merged receipts keep
 // their native size.
-#let receipt-a4-layout(doc, size: 8pt, font: ("Sarasa Mono SC",), columns: 4) = {
+#let receipt-a4-layout(
+  doc,
+  size: 8pt,
+  font: ("Sarasa Mono SC",),
+  columns: 4,
+) = {
   set page(
     paper: "a4",
     flipped: true,
@@ -74,7 +99,12 @@
 // Aggregate layout: portrait A5 flowing into 2 columns. A5 width (148mm) fits
 // exactly two A7-width (74mm) columns, so merged receipts keep their native
 // size, just arranged vertically.
-#let receipt-a5-layout(doc, size: 8pt, font: ("Sarasa Mono SC",), columns: 2) = {
+#let receipt-a5-layout(
+  doc,
+  size: 8pt,
+  font: ("Sarasa Mono SC",),
+  columns: 2,
+) = {
   set page(
     paper: "a5",
     margin: (x: 8pt, y: 10pt),

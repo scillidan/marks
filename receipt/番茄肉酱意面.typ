@@ -9,12 +9,16 @@
 + 出锅，可加欧芹、帕玛森奶酪@qs
 #v(.6em)
 ≈1@kg\所需食材：
-#table(stroke: none, inset: 2pt, align: left, columns: 2,
+#table(
+  stroke: none,
+  inset: 2pt,
+  align: left,
+  columns: 2,
   [碎牛肉], [#(60 * 16)@g],
   [盐], [#(1 * 16)@tsp],
   [橄榄油], [#(1 * 16)@tbsp],
   [蒜], [#(2 * 16)@clove],
   [洋葱], [#(40 * 16)@g],
   [西红柿酱], [#(80 * 16)@g],
-  [西红柿块], [#(80 * 16)@g]
+  [西红柿块], [#(80 * 16)@g],
 )

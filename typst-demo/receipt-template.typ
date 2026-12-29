@@ -4,24 +4,32 @@
 #import "@preview/itemize:0.2.0" as el
 
 #let short-long-term(mode, short-form, long-form) = {
-    // Force short mode by default, ignoring the first-use "both" behavior
-    let m = if mode == none or mode == "" or mode == "both" { "short" } else { mode }
-    if m == "short" { short-form }
-    else if m == "long" { long-form }
-    else {
-      short-form + " (" + long-form + ")"
-    }
+  // Force short mode by default, ignoring the first-use "both" behavior
+  let m = if mode == none or mode == "" or mode == "both" {
+    "short"
+  } else {
+    mode
+  }
+  if m == "short" {
+    short-form
+  } else if m == "long" {
+    long-form
+  } else {
+    short-form + " (" + long-form + ")"
+  }
 }
 
 #let resume-enum(doc) = el.default-enum-list(auto-resuming: auto)[
   #el.auto-resume-enum(auto-resuming: true, doc)
 ]
 
-#let divider() = {{
-  v(.1em)
-  line(stroke: 1pt, length: 100%)
-  v(.1em)
-}}
+#let divider() = {
+  {
+    v(.1em)
+    line(stroke: 1pt, length: 100%)
+    v(.1em)
+  }
+}
 
 #let indent(content) = {
   h(2em)
@@ -40,6 +48,10 @@
       ]
     ]
   }
-  show: init-glossary.with(yaml("receipt-measure.yaml"), term-links: true, format-term: short-long-term)
+  show: init-glossary.with(
+    yaml("receipt-measure.yaml"),
+    term-links: true,
+    format-term: short-long-term,
+  )
   doc
 }

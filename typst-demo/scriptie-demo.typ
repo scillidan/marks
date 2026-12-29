@@ -1,13 +1,13 @@
 // https://typst.app/universe/package/scriptie
-#import "@preview/scriptie:0.2.0":*
+#import "@preview/scriptie:0.2.0": *
 #show: qscript
 
 #titlepage(
-  title:[Your script],
-  author:("You", "Your Cowriter"),
-  version:"First draft",
-  contact:"contact info",
-  subtitle:"subtitle"
+  title: [Your script],
+  author: ("You", "Your Cowriter"),
+  version: "First draft",
+  contact: "contact info",
+  subtitle: "subtitle",
 )
 
 == INT. TYPST UNIVERSE - RIGHT NOW.

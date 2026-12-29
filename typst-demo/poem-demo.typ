@@ -11,18 +11,20 @@
   block(
     inset: (x: 2em, y: 1em),
     eval(
-      it.text
+      it
+        .text
         .replace(regex("\n\n+"), "#parbreak()")
-        .replace(regex("\n( *)"), (i) => {
+        .replace(regex("\n( *)"), i => {
           "\ "
-          if i.captures.at(0).len() > 0 { "#h(" + repr(i.captures.at(0).len() * space-width) + ")" }
+          if i.captures.at(0).len() > 0 {
+            "#h(" + repr(i.captures.at(0).len() * space-width) + ")"
+          }
         }),
       mode: "markup",
-      scope: (
-        :
+      scope: (:
         // add whatever you need here
-      )
-    )
+      ),
+    ),
   )
 }
 ```poem

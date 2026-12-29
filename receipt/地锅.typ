@@ -1,6 +1,8 @@
 = 地锅
 // method
-#link("https://scillidan.github.io/BYYA-site/docs/laguna/#lg=1&slide=pachamanca")[Pachamanca]
+#link(
+  "https://scillidan.github.io/BYYA-site/docs/laguna/#lg=1&slide=pachamanca",
+)[Pachamanca]
 #divider()
 + 备好食材
 + 用不含硫磺的石块堆砌土灶
