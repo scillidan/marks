@@ -1,4 +1,5 @@
 > At its core, PWA is still a web app that can be accessed via any web browser; it is discoverable and can be indexed by search engines and gain free organic traffic; it is built on top of URL and linkable by default, meaning it is zero-friction, zero-install, and easy to share. With the progressive enhancement, it can get many features that are only available for native apps, such as:  
+>
 > - installable: PWA can be installed as an independent app via the browser prompt or App Store
 > - discoverable: PWA has its own icon on your desktop, dock or home screen on your devices after installation
 > - standalone window: PWA has its own window after installation, so you won’t be lost in the sea of tabs in your browser
@@ -9,6 +10,7 @@
 
 译（Gemma-3-12B-IT (Q5_K_M)）：  
 本质上, PWA仍然是一个可以通过任何网络浏览器访问的网页应用；它具有可发现性，可以被搜索引擎索引，并获得免费的自然流量；它建立在URL之上，默认情况下可链接，这意味着它具有零摩擦、无需安装和易于分享的特性。通过渐进增强，它可以获得只有原生应用程序才能访问的许多功能，例如：
+
 - 可安装：PWA可以通过浏览器提示或应用商店作为独立应用程序进行安装
 - 可发现性：安装后，PWA在您的设备桌面、文档或主屏幕上会有自己的图标
 - 独立窗口：PWA安装后拥有自己的窗口，因此您将不会在浏览器的标签页海洋中迷失方向

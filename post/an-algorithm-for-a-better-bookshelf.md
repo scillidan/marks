@@ -65,16 +65,16 @@ Then again, the new work “opens things up,” Blelloch said. “Who knows what
 ## Further Reading
 
 - *Bender, M. et al.*  
-	**Anti-persistence on persistent storage: History-independent sparse tables and dictionaries. In *Proc. 35th ACM SIGMOD-SIGACT-SIGART Symposium on Principles of Database Systems (PODS)*, pages 289-302, June 2016.**
+  **Anti-persistence on persistent storage: History-independent sparse tables and dictionaries. In *Proc. 35th ACM SIGMOD-SIGACT-SIGART Symposium on Principles of Database Systems (PODS)*, pages 289-302, June 2016.**
 - *Bender, M. et al.*  
-	**Online list labeling: breaking the log2n barrier. *IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS)*, pages 980-990, 2022.**
--   Bulánek, J. et al.  
-	**Tight lower bounds for the online labeling problem. In *Proc. 44th annual ACM Symposium on Theory of Computing (STOC)*, pages 1185-1198, 2012.**
+  **Online list labeling: breaking the log2n barrier. *IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS)*, pages 980-990, 2022.**
+- Bulánek, J. et al.  
+  **Tight lower bounds for the online labeling problem. In *Proc. 44th annual ACM Symposium on Theory of Computing (STOC)*, pages 1185-1198, 2012.**
 - *Bulánek, J. et al.*  
-	**On randomized online labeling with polynomially many labels. In *Proc. International Colloquium on Autamata, Languages, and Programming (ICALP), volume 7965 of Lecture Notes in Computer Science*, pages 291-203, Springer, 2013.**
+  **On randomized online labeling with polynomially many labels. In *Proc. International Colloquium on Autamata, Languages, and Programming (ICALP), volume 7965 of Lecture Notes in Computer Science*, pages 291-203, Springer, 2013.**
 - *Dietz, P. and Zhang, J.*  
-	**Lower bounds for monotonic list labeling. In *Scandinavian Workshop on Algorithm Theory, volume 447 of Lecture Notes in Computer Science*, pages 173-180, Springer, 1990.**
+  **Lower bounds for monotonic list labeling. In *Scandinavian Workshop on Algorithm Theory, volume 447 of Lecture Notes in Computer Science*, pages 173-180, Springer, 1990.**
 - *Dietz, P. et al.*  
-	**A tight lower bound for online monotonic list labeling. *SIAM Journal on Discrete Mathematics, 18* (3):626-637, 2004.**
+  **A tight lower bound for online monotonic list labeling. *SIAM Journal on Discrete Mathematics, 18* (3):626-637, 2004.**
 - *Itai, A. et al.*  
-	**“A sparse table implementation of priority queues.” In *Proc. 8th International Colloquium on Automata, Languages and Programming (ICALP), volume 115 of Lecture Notes in Computer Science*, pages 417-431, Springer, 1981.**
+  **“A sparse table implementation of priority queues.” In *Proc. 8th International Colloquium on Automata, Languages and Programming (ICALP), volume 115 of Lecture Notes in Computer Science*, pages 417-431, Springer, 1981.**

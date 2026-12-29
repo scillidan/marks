@@ -51,7 +51,7 @@ These stretches will help to relieve tension in your head, neck, and shoulders. 
 Photo via Active Body, Creative Mind
 
 1. Drop your chin down to your chest, holding it there for five breaths.
-2. Return to a neutral position and allow your head to gently fall back for five breaths. 
+2. Return to a neutral position and allow your head to gently fall back for five breaths.
 
 ![](assets/8-stretches-to-do-before-bed_03.jpg)  
 Photo via Active Body, Creative Mind

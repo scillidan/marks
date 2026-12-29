@@ -12,6 +12,7 @@
 > Research has shown that what you’ve done before is a strong indicator of what you’ll do next. This means established habits are hard to break. But if you keep at it, your new behaviors will turn into habits, too. Persistence works — at first it might be painful to get up at 5 a.m. for that jog, but soon it will be second nature. [heart.org, "How to Break Bad Habits and Change Behaviors"]
 
 译：  
+
 - **识别线索。**  
 某种东西必须触发一个习惯，线索可以是任何东西。也许压力让你渴望巧克力，或者闹钟的声音促使你按下贪睡按钮。识别线索帮助你了解是什么让你的习惯开始运作。
 - **打断。**  

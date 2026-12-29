@@ -71,12 +71,12 @@ Symbols and their order for footnote References
 The convention is to use these symbols in a particular order on the page as seen in this example, _Journey to Britain_, Bronwen Riley
 
 ![](assets/footnotes-and-asides_05.jpg)  
-part of a page from *Journey to Britain*, Bronwen Riley
+part of a page from _Journey to Britain_, Bronwen Riley
 
 Unusually, both symbols and numbers can be used as in this example from _The Devils Details_, Chuck Zerby
 
 ![](assets/footnotes-and-asides_06.jpg)  
-a page from *The Devils Details*, Chuck Zerby
+a page from _The Devils Details_, Chuck Zerby
 
 In this case, symbols are used for general notes and the numbers are used for citations.
 
@@ -90,7 +90,7 @@ a leaf from the Chudleigh Bible, in Latin, illuminated manuscript on vellum - no
 Sidenotes may not need the reference numbers or symbols as long as they can be near to the context within the text block. Here as a sample spread from _The Book of Barely Imagined Beings_, Casper Henderson.
 
 ![](assets/footnotes-and-asides_08.png)  
-a double page spread from *The Book of Barely Imagined Beings*, Casper Henderson
+a double page spread from _The Book of Barely Imagined Beings_, Casper Henderson
 
 On the other hand Edward R. Tufte[^2] is well known for his beautifully designed books about the display of information and we can see in this example from _Visual Explanations_, that he uses numbers for the margin notes.
 
@@ -100,7 +100,7 @@ a spread from _Visual Explanations_, Edward R. Tufte
 Robert Bringhurst uses both side notes and footnotes in his _The Elements of Typographic Style_:
 
 ![](assets/footnotes-and-asides_10.png)  
-a spread from *The Elements of Typographic Style*, Robert Bringhurst
+a spread from _The Elements of Typographic Style_, Robert Bringhurst
 
 ## Practical Methods
 
@@ -152,7 +152,7 @@ All of the above can (and has been) presented on the screen as in print with the
 Hypercard on the MAC was able to create linking of pages but also making references and glossary items popup on mouse click as seen here in the Voyager publication on CD-ROM of _Macbeth_[^4].
 
 ![](assets/footnotes-and-asides_14.gif)  
-a page from the Hypercard *Macbeth*, a Voyager CD-ROM
+a page from the Hypercard _Macbeth_, a Voyager CD-ROM
 
 In the screen based medium, we can adopt other methods for linking references in the text to footnote content. Of course we can’t call them footnotes anymore and they may be _hyperlinks_ or _popups_.
 
@@ -231,7 +231,7 @@ With some elegant javascript we can turn these footnote references into popup li
 
 ### Javascript to the rescue
 
-On my web site (_publisha.github.io_) I use a jQuery plugin generously provided by Chris Sauve. The plugin (available here: _https://github.com/lemonmade/bigfoot_ ), converts the footnote into a popup box for the destination but also provides a fallback standard footnote that still appears at the bottom of the web page. You can see this in action here:
+On my web site (_publisha.github.io_) I use a jQuery plugin generously provided by Chris Sauve. The plugin (available here: _<https://github.com/lemonmade/bigfoot>_ ), converts the footnote into a popup box for the destination but also provides a fallback standard footnote that still appears at the bottom of the web page. You can see this in action here:
 
 ![](assets/footnotes-and-asides_22.gif)  
 a footnote becomes a popup not on a web page with javascript
@@ -364,10 +364,10 @@ _In this version of ‘Twelfth Night’ MA student Alicia Ballard has used both 
 
 It is essential that publishers of digital content do convert their _out of the flow_ content to be interactive through click or touch.
 
-[^1]: Chuck Zerby, *The Devil’s Details: A History of Footnotes* (Touchstone 2002)
-[^2]: see this thread on Edward Tufte’s website about side notes: https://www.edwardtufte.com/bboard/q-and-a-fetch-msg?msg_id=0000ld
-[^3]: Peter Kahrel’s web site is here: http://www.kahrel.plus.com/indesign/footnotes.html
-[^4]: https://archive.org/details/macbeth-cdrom
-[^5]: see Jacob Nielsen’s web site for a history of hypertext: https://www.nngroup.com/articles/hypertext-history/
-[^6]: https://www.ted.com/talks/ian_ritchie_the_day_i_turned_down_tim_berners_lee
-[^7]: https://acdlite.github.io/jquery.sidenotes/
+[^1]: Chuck Zerby, _The Devil’s Details: A History of Footnotes_ (Touchstone 2002)
+[^2]: see this thread on Edward Tufte’s website about side notes: <https://www.edwardtufte.com/bboard/q-and-a-fetch-msg?msg_id=0000ld>
+[^3]: Peter Kahrel’s web site is here: <http://www.kahrel.plus.com/indesign/footnotes.html>
+[^4]: <https://archive.org/details/macbeth-cdrom>
+[^5]: see Jacob Nielsen’s web site for a history of hypertext: <https://www.nngroup.com/articles/hypertext-history/>
+[^6]: <https://www.ted.com/talks/ian_ritchie_the_day_i_turned_down_tim_berners_lee>
+[^7]: <https://acdlite.github.io/jquery.sidenotes/>

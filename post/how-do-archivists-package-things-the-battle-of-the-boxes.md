@@ -100,7 +100,7 @@ Why? It’s easier to *control* records packed up this way. And for archivists d
 
 ## How we do it
 
-What does all this actually look like on the inside? We’re going to show you, and from two different perspectives. We’ll demonstrate how standard packaging works in   
+What does all this actually look like on the inside? We’re going to show you, and from two different perspectives. We’ll demonstrate how standard packaging works in
 
 - **Canada**, representing North America
 - The **UK**, also representing some European countries
@@ -109,8 +109,8 @@ As we’ll see, there is one major difference between the two styles. We’ll du
 
 **So, let’s look at each style with respect to two major categories**:
 
-1.  Basic supplies: the physical containers we rely on
-2.  Basic configuration: how we use those supplies properly
+1. Basic supplies: the physical containers we rely on
+2. Basic configuration: how we use those supplies properly
 
 ## CANADA: VERTICAL standard packaging
 
@@ -353,7 +353,7 @@ Over the years, I’ve met archivists from both sides of the Atlantic who were i
 
 ## Wrapping up
 
-Interestingly, the horizontal versus vertical division we’ve looked at is echoed in archives around the world. Glimpses of archival storage on social media posts suggest that across Europe, for example, both methods are followed.   
+Interestingly, the horizontal versus vertical division we’ve looked at is echoed in archives around the world. Glimpses of archival storage on social media posts suggest that across Europe, for example, both methods are followed.
 
 What is the basis for what seems a big difference (to archivists anyway)? The answer likely lies in the emphasis on vertical storage in the US after the invention of the filing cabinet in the late 19th century – and the fact that many North American archives put down formal roots after this time. Media historian [Craig Robertson](https://camd.northeastern.edu/people/craig-robertson/#:~:text=Craig%20Robertson%20is%20a%20media,storage%20and%20circulation%20of%20information.) has written a fascinating [article](https://placesjournal.org/article/the-filing-cabinet-and-20th-century-information-infrastructure/) and now a [book](https://www.upress.umn.edu/9781517909468/the-filing-cabinet/) on vertical storage and its role in office culture for those who wish to pursue a direct link to the archival [Hollinger box](https://www.hollingermetaledge.com/our-history/#:~:text=Hollinger%20Metal%20Edge%20was%20founded,of%20valuable%20documents%20and%20photographs.).
 
@@ -377,7 +377,7 @@ Archival work is, if nothing else, a compromise with reality. While we can’t h
 
 ## Bonus gallery of packaging picks
 
-We conclude with a casual stroll through archival packaging examples from both the UK and Canada that go beyond what we’ve explored above. (We feel morally obligated to point out that all boxes depicted below have lids, even when not shown!) We hope this slideshow demonstrates our unity of purpose and practice on both sides of the Atlantic. 
+We conclude with a casual stroll through archival packaging examples from both the UK and Canada that go beyond what we’ve explored above. (We feel morally obligated to point out that all boxes depicted below have lids, even when not shown!) We hope this slideshow demonstrates our unity of purpose and practice on both sides of the Atlantic.
 
 ![](assets/how-do-archivists-package-things-the-battle-of-the-boxes_g1_01.jpg)  
 A photograph album in a flat box at the Region of Peel Archives. Highly acidic albums and scrapbooks are a challenge if photos and other documents are glued into them, or pages feature important annotations. Often the best we can do is store the album as is, perhaps interleaving pages with acid-free tissue.
@@ -425,7 +425,7 @@ Wrapped ledgers at the Region of Peel Archives.
 A growing collection of postcards housed in sleeves in a complementary box, at the Region of Peel Archives.
 
 ![](assets/how-do-archivists-package-things-the-battle-of-the-boxes_g1_16.jpg)  
-Map cabinets at the Region of Peel Archives, housing broadsides (posters), maps, plans, and other large-scale documents. 
+Map cabinets at the Region of Peel Archives, housing broadsides (posters), maps, plans, and other large-scale documents.
 
 ![](assets/how-do-archivists-package-things-the-battle-of-the-boxes_g1_17.jpg)  
-Fragile and compromised glass plate negative stabilized in a custom enclosure made by a conservator, at the Region of Peel Archives. 
+Fragile and compromised glass plate negative stabilized in a custom enclosure made by a conservator, at the Region of Peel Archives.

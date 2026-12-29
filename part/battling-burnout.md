@@ -1,4 +1,5 @@
 > While I did receive help from work, my family and from professionals, it’s important to realize that in the end you’re the only one who can solve your problems. So here’s a list of things that I did that I think were helpful:  
+>
 > - ****Be kind towards myself****  
 > I try to reduce the expectations on myself, and I try not to beat myself up if I don’t do everything as quickly as I’d like to.  
 > But honestly, it’s really hard.
@@ -13,6 +14,7 @@
 
 译：  
 虽然我得到了来自工作的帮助、家人的支持以及专业人士的帮助，但重要的是要意识到，最终只有你自己才能解决自己的问题。因此，我列出了对我有帮助的事情清单：  
+
 - **对自己要友善**  
 我尽量降低对自己的期望，也尽量不苛责自己，如果我没有像希望的那样快速完成所有事情。  
 但老实说，这真的很难。

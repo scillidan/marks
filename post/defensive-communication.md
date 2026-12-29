@@ -11,7 +11,7 @@ I am not responsible for the transcription or edits otherwise. —Reagle
 
 # DEFENSIVE COMMUNICATION
 
-*(Transcribed from a mimeographed paper discovered at the University of Toledo, 4/88. Edited only to reduce gender-specific references. des â€” Note: The original text, with references, appears in Appendix C of the **Trust** book. Jack has said that this article, which came out of research performed for the Office of Naval Research, "has been more widely distributed than any of my other publications.")*
+_(Transcribed from a mimeographed paper discovered at the University of Toledo, 4/88. Edited only to reduce gender-specific references. des â€” Note: The original text, with references, appears in Appendix C of the **Trust** book. Jack has said that this article, which came out of research performed for the Office of Naval Research, "has been more widely distributed than any of my other publications.")_
 
 One way to understand communication is to view it as a people process rather than a language process. If one is to make fundamental improvement in communication, one must make changes in interpersonal relationships. One possible type of alterationâ€”and the one with which this paper is concernedâ€”is that of reducing the degree of defensiveness.
 
@@ -38,9 +38,10 @@ Because our attitudes toward other persons are frequently, and often necessarily
 ## TABLE 1
 
 **Categories of Behavior Characteristic of Supportive and Defensive Climates in Small Groups**  
+
 | Defensive Climates | Supportive Climates |
 | :- | :- |
-| 1. Evaluation | 1. Description | 
+| 1. Evaluation | 1. Description |
 | 2. Control | 2. Problem Orientation |
 | 3. Strategy | 3. Spontaneity |
 | 4. Neutrality | 4. Empathy |
@@ -97,7 +98,7 @@ One reduces the defensiveness of the listener when one communicates that one is 
 
 The implications of the above material for the parent, the teacher, the manager, the administrator, or the therapist are fairly obvious. Arousing defensiveness interferes with communication and thus makes it difficultâ€”and sometimes impossibleâ€”for anyone to convey ideas clearly and to move effectively toward the solution of therapeutic, educational, or managerial problems.
 
-*Footnotes:*
+_Footnotes:_
 
 [^2]: J. R. Gibb, "Defense Level and Influence Potential in Small Groups," in L. Petrullo and B. M. Bass (eds.), _Leadership and Interpersonal Behavior_ (New York: Holt, Rinehart and Winston, 1961), pp. 66-81
 [^3]: J. R. Gibb, "Sociopsychological Processes of Group Instruction," in N. B. Henry (ed.), _The Dynamics of Instructional Groups_ (Fifty-ninth Yearbook of the National Society of the Study of Education, Part II, 1960), pp. 115-135.

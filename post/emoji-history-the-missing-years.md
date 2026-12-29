@@ -119,7 +119,7 @@ image courtesy of [ETL character database](http://etlcdb.db.aist.go.jp/etlcdb/)
 
 I was interested in how the emoji that I have redrawn compared to the 1997 _SoftBank_ and 1999 DoCoMo sets, and an early Pocket Bell, so here’s a little table.
 
-| _Sharp PA-8500_   | _NEC PI-ET1_ | _Sharp PI-4000_ | Pocket Bell R-FAHC | _SoftBank_ | NTT DoCoMo |
+|                   | _Sharp PA-8500_   | _NEC PI-ET1_ | _Sharp PI-4000_ | Pocket Bell R-FAHC | _SoftBank_ | NTT DoCoMo |
 | :-                | :-           | :-              | :-                 | :-         | :-         | :-    |
 | Year              | 1988         | 1990            | 1994               | 1995       | 1997       | 1999  |
 | Quantity (approx) | 100          | 130             | 170                | 7          | 90         | 176   |

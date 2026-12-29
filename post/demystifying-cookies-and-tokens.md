@@ -71,7 +71,7 @@ Image 4. Website ‘Inspect’ will let you see the cookies for that specific we
 Image 5. Cookie consent is also visible
 
 ![](assets/demystifying-cookies-and-tokens_06.png)  
-Image 6. The result of opening Google Chrome which opens www.google.com website by default and checking active cookies!
+Image 6. The result of opening Google Chrome which opens [www.google.com](https://www.google.com) website by default and checking active cookies!
 
 ### Types of cookies
 
@@ -179,8 +179,8 @@ ID tokens are acquired using the OpenID Connect (OIDC) sign-in flow, which is an
 
 Microsoft has two versions of ID tokens and both have different endpoints. The difference between the versions is in the information and the claims they can contain.
 
-- v1.0 **https://login.microsoftonline.com/common/oauth2/authorize**
-- v2.0 **https://login.microsoftonline.com/common/oauth2/v2.0/authorize**
+- v1.0 **<https://login.microsoftonline.com/common/oauth2/authorize>**
+- v2.0 **<https://login.microsoftonline.com/common/oauth2/v2.0/authorize>**
 
 ![](assets/demystifying-cookies-and-tokens_09.jpg)
 
@@ -284,7 +284,7 @@ Below the token we’ve pasted is the token contents decoded and the ‘Claims�
 - **“typ”: “JWT”** indicates the token type is JSON Web Token
 - **“alg”: “RS256”** means that the signature of this token uses RSA Signature with SHA-256 algorithm
 - **“aud”: “00000003-0000-0000-c000-000000000000”** means that the token recipient (_audience_) is **Microsoft Graph**
-- **“iss”: “https://sts.windows.net/f77b793c-9409-XXXX-XXXX-b793feaadb48/”** indicates that the issuer of the token is Azure Active Directory v1 endpoint
+- **“iss”: “<https://sts.windows.net/f77b793c-9409-XXXX-XXXX-b793feaadb48/>”** indicates that the issuer of the token is Azure Active Directory v1 endpoint
 - **“appid”: “de8bc8b5-d9f9-48b1-a8ad-b748da725064”** means that the client using the token is **Graph Explorer** as it uses the token to call the Microsoft Graph API
 - **“scp”: “openid profile User.Read email”** lists the API scopes that are the application (Graph Explorer) has requested and what has been consented and what the Microsoft Graph has exposed
 - **“ver”: “1.0”** indicates the token version

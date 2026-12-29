@@ -16,7 +16,7 @@ The team were excavating the ancient village of Tasgetium (now Eschenz, Switzerl
 
 It was here that, nestled among the remains of familiar foods such as plums, damsons, cherries, peaches and walnuts in an ancient cesspit, the archaeologists [found 19 curiously large seeds](https://www.researchgate.net/publication/225786933_First_evidence_of_Mespilus_germanica_L_medlar_in_Roman_Switzerland). Though they were, let's say, "deposited" there nearly 2,000 years ago, they almost looked fresh enough to have been found yesterday – except that the fruit they belong to is now so obscure, it can baffle even professional botanists.
 
-The polite, socially acceptable name by which it's currently known is the medlar. But for the best part of 900 years, the fruit was called the "open-arse" – thought to be a reference to the appearance of its own large "*calyx*" or bottom. The medlar's aliases abroad were hardly more flattering. In France, it was [variously known as](https://www.jstor.org/stable/4255177?seq=3#metadata_info_tab_contents) "_la partie postérieure de ce quadrupede_" (the posterior part of this quadruped), "*cu d'singe*" (monkey's bottom), "*cu d'ane*" (donkey's bottom), and *cul de chien* (dog's bottom)… you get the idea.
+The polite, socially acceptable name by which it's currently known is the medlar. But for the best part of 900 years, the fruit was called the "open-arse" – thought to be a reference to the appearance of its own large "*calyx*" or bottom. The medlar's aliases abroad were hardly more flattering. In France, it was [variously known as](https://www.jstor.org/stable/4255177?seq=3#metadata_info_tab_contents) "*la partie postérieure de ce quadrupede*" (the posterior part of this quadruped), "*cu d'singe*" (monkey's bottom), "*cu d'ane*" (donkey's bottom), and *cul de chien* (dog's bottom)… you get the idea.
 
 And yet, medieval Europe was crazy about this fruit.
 
@@ -27,7 +27,7 @@ The first record of the medlar's existence is a fragment of Greek poetry from th
 
 From there, the fruit's popularity steadily increased. It became a staple of medieval monasteries and royal courtyards, as well as public spaces such as village greens.
 
-It's featured in Chaucer's Canterbury Tales, Shakespeare's Romeo and Juliet, and the two-time queen consort Anne of Brittany's Book of Hours _–_ a kind of illustrated religious manuscript popular in the Middle Ages. Henry VIII had the medlar planted at Hampton Court, and gifted his French counterpart with large quantities.
+It's featured in Chaucer's Canterbury Tales, Shakespeare's Romeo and Juliet, and the two-time queen consort Anne of Brittany's Book of Hours *–* a kind of illustrated religious manuscript popular in the Middle Ages. Henry VIII had the medlar planted at Hampton Court, and gifted his French counterpart with large quantities.
 
 The fruit reached its peak in the 1600s when it was widely grown across England – as ordinary as apples, pears, mulberries and quince. From this lofty pinnacle, it underwent a steady decline. It was still widely known until the early 20th Century, though less celebrated. Then in the 1950s it abruptly vanished from the public consciousness altogether.
 

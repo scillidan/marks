@@ -8,7 +8,7 @@ Source: https://type.today/en/journal/spaces
 
 # Manual: Spaces
 
-*Whitespace is the most invisible and, arguably, the most important of typographic elements. There are no less than ten whitespace characters in Latin and Cyrillic typography—and here’s what they are, when to use them, and how to find them*
+_Whitespace is the most invisible and, arguably, the most important of typographic elements. There are no less than ten whitespace characters in Latin and Cyrillic typography—and here’s what they are, when to use them, and how to find them_
 Space (whitespace) is a whole group of glyphs, one of the most important and frequently-used. Any computer user knows space as the widest key on their keyboard, however the notion itself is much bigger and comprises multiple important typographic terms and ideas.
 
 Space in general is a blank unprinted area, a counterform that separates letters, words, lines etc. In typography, there are several types of spaces: sinkage (space on a page above a textblock), indent (space before the paragraph), leading (vertical space), word spacing, and letter spacing. In this article, we will primarily focus on word spacing, i.e. the space as a glyph.
