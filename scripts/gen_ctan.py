@@ -9,11 +9,10 @@
 import argparse
 import concurrent.futures
 import os
+import shutil
 import subprocess
 import sys
 from pathlib import Path
-
-import shutil
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 sys.stderr.reconfigure(encoding="utf-8", errors="replace")

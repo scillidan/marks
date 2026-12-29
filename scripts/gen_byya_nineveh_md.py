@@ -13,9 +13,8 @@ import shutil
 import sys
 from pathlib import Path
 
-from bs4 import BeautifulSoup
-
 from _common import check_dependencies, compile_typst, convert_to_jpg
+from bs4 import BeautifulSoup
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 sys.stderr.reconfigure(encoding="utf-8", errors="replace")
