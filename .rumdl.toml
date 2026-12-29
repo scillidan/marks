@@ -1,0 +1,22 @@
+# Content markdown preserves post/chat style: long lines, inline HTML,
+# emphasis-as-heading, punctuation in headings, repeated subsection headings
+# and legacy images without alt text are intentional across existing posts.
+[global]
+disable = [
+  "MD001",  # heading level increments (existing post outlines jump levels)
+  "MD013",  # line length
+  "MD024",  # duplicate headings (repeated subsections in long posts)
+  "MD026",  # heading trailing punctuation (titles/headings end with :, ?. etc.)
+  "MD027",  # multiple spaces after blockquote marker
+  "MD033",  # inline HTML (supported by the markdown pipeline)
+  "MD036",  # emphasis used as a heading (intentional chat/post style)
+  "MD038",  # spaces inside code spans (e.g. `## `)
+  "MD040",  # fenced code blocks without language (metadata blocks)
+  "MD041",  # first line heading (READMEs and fragments)
+  "MD045",  # image alt text (legacy images lack descriptions)
+  "MD047",  # eof newline is owned by hk hygiene
+  "MD059",  # descriptive link text (legacy link text)
+  "MD064",  # consecutive spaces in prose
+  "MD066",  # duplicate footnote definitions across chapters
+  "MD067",  # footnote definition order across chapters
+]

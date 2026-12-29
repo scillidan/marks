@@ -4,22 +4,18 @@ import "hk:/Builtins.pkl"
 local assets = List(
   "**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.webp", "**/*.avif",
   "**/*.gif", "**/*.ico", "**/*.svg", "**/*.bmp",
-  "**/*.pdf", "**/*.mp3", "**/*.ogg", "**/*.wav", "**/*.mp4", "**/*.webm",
 )
 
 fail_fast = false
-// _output/ holds generated PDFs (some tracked); _temp/ holds build scratch.
 exclude = List("**/.git/**", "**/.ruff_cache/**", "**/_temp/**", "**/_output/**")
 
 local checks = new Mapping<String, Step | Group> {
   ["merge-conflict"] = Builtins.check_merge_conflict
 
   ["large-files"] = new Step {
-    // 50 MiB ceiling for non-media files (largest tracked non-asset is ~54 KiB).
-    // glob ensures the step skips instead of running with empty {{files}}.
     glob = List("**/*")
     exclude = assets
-    check = "hk util check-added-large-files --maxkb 51200 {{files}}"
+    check = "hk util check-added-large-files --maxkb 5000 {{files}}"
   }
 
   ["ruff"] = Builtins.ruff
@@ -31,13 +27,14 @@ local checks = new Mapping<String, Step | Group> {
   ["stylua"] = Builtins.stylua
   ["typstyle"] = Builtins.typstyle
   ["prettier"] = (Builtins.prettier) { glob = List("**/*.html", "**/*.css", "**/*.json") }
+  ["rumdl"] = Builtins.rumdl
+  ["stylelint"] = Builtins.stylelint
 
   ["actionlint"] = Builtins.actionlint
 
   ["hygiene"] = new Group {
     steps {
       ["trailing-whitespace"] = (Builtins.trailing_whitespace) {
-        // Two trailing spaces are intentional Markdown hard line breaks across md posts.
         exclude = assets + List("**/*.md", "**/*.lrc")
       }
       ["eof-newline"] = (Builtins.newlines) {
